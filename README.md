@@ -4,7 +4,7 @@ A small experiment on a question that decides whether QUBO-based optimisation wo
 
 **Report (PDF, 2 pages):** [QUBO_Penalty_Study.pdf](QUBO_Penalty_Study.pdf)
 
-![P(optimal) vs penalty weight](results/penalty_sweep.png)
+![P(optimal) vs penalty weight](penalty_sweep.png)
 
 ## The problem
 
