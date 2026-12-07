@@ -2,6 +2,10 @@
 
 A small experiment on a question that decides whether QUBO-based optimisation works in practice: **how large should the penalty weight be?**
 
+**Report (PDF, 2 pages):** [QUBO_Penalty_Study.pdf](QUBO_Penalty_Study.pdf)
+
+![P(optimal) vs penalty weight](results/penalty_sweep.png)
+
 ## The problem
 
 Assign *n* deliveries to *m* vehicles. Each pairing has a cost (distance from the vehicle's depot), and vehicle loads should stay balanced. Every delivery must go on exactly one vehicle.
@@ -49,7 +53,5 @@ python study.py 4 3 12   # 4 deliveries, 3 vehicles, 12 instances (~4 min)
 ```
 
 Results are written to `results/`.
-
-Interactive report: [link to the report page]
 
 Akella Ahlad Achintya · December 2026
